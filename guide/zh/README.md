@@ -69,6 +69,7 @@ SnapMark 可以截取 Windows 屏幕，并添加**之后仍可编辑**的标注�
 结果始终**只包含选中的区域**，以屏幕的**原始分辨率**输出，所见即所得。
 
 - **复制**（Enter）：进入剪贴板，可直接粘贴。
+- **搜索相似图片**（工具栏按钮）：像**复制**一样复制结果，然后在浏览器中打开图片搜索页面（Google Lens、Bing 或 TinEye）；按 **Ctrl+V** 粘贴。SnapMark 本身不发送任何内容。
 - **保存**（Ctrl+S）：直接保存到保存文件夹，文件名如 `snapmark_20261125_143005.png`（日期_时间）。不会覆盖已有文件（会加上 `_2`、`_3`…后缀）。默认文件夹：`图片\SnapMark`。
 - **另存为**（Ctrl+Shift+S）：自己选择文件名和文件夹。
 
@@ -92,6 +93,7 @@ SnapMark 可以截取 Windows 屏幕，并添加**之后仍可编辑**的标注�
 | 保存文件夹 | Ctrl+S 的保存位置。 |
 | 语言 | Bahasa Indonesia、English、Español、Deutsch、日本語、简体中文、Français、Italiano、Português (Brasil)、한국어、Русский、العربية、Nederlands，或跟随 Windows。 |
 | 历史记录 | 保留的条数（0 = 关闭，最多 500）。 |
+| 图片搜索 | “搜索相似图片”按钮使用的网站：Google Lens、Bing、TinEye。在 Bing 中，请先点击相机图标，再粘贴。图片会被复制，由你在浏览器中自行粘贴。 |
 | 随 Windows 启动 | 登录后 SnapMark 立即可用。 |
 | 提示颜色 | 选择区域时说明文字的颜色。 |
 | 主题 | 跟随 Windows、浅色、深色或 Liquid Glass。 |

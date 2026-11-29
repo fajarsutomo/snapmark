@@ -69,6 +69,7 @@ La couleur, l'épaisseur, la taille de police et le gras se règlent dans la bar
 Le résultat est toujours **uniquement la zone sélectionnée**, à la **résolution d'origine** de l'écran, exactement comme vous la voyez.
 
 - **Copier** (Entrée) : va dans le presse-papiers, prêt à coller.
+- **Rechercher des images similaires** (bouton de la barre d'outils) : copie le résultat comme **Copier**, puis ouvre la page de recherche d'images (Google Lens, Bing ou TinEye) dans le navigateur ; collez avec **Ctrl+V**. SnapMark n'envoie rien lui-même.
 - **Enregistrer** (Ctrl+S) : directement dans le dossier d'enregistrement sous le nom `snapmark_20261125_143005.png` (date_heure). Un fichier existant n'est jamais écrasé (un suffixe `_2`, `_3`, … est ajouté). Dossier par défaut : `Images\SnapMark`.
 - **Enregistrer sous** (Ctrl+Maj+S) : choisissez vous-même le nom et le dossier.
 
@@ -92,6 +93,7 @@ Zone de notification → **Paramètres**.
 | Dossier d'enregistrement | Destination de Ctrl+S. |
 | Langue | Bahasa Indonesia, English, Español, Deutsch, 日本語, 简体中文, Français, Italiano, Português (Brasil), 한국어, Русский, العربية, Nederlands, ou comme Windows. |
 | Historique | Nombre d'éléments conservés (0 = désactivé, 500 au maximum). |
+| Recherche d'images | Site utilisé par le bouton de recherche d'images similaires : Google Lens, Bing, TinEye. Sur Bing, cliquez d'abord sur l'icône de l'appareil photo, puis collez. L'image est copiée et vous la collez vous-même dans le navigateur. |
 | Démarrer avec Windows | SnapMark est prêt dès l'ouverture de session. |
 | Couleur de l'aide | Couleur du texte d'instructions pendant le choix d'une zone. |
 | Thème | Comme Windows, Clair, Sombre ou Liquid Glass. |

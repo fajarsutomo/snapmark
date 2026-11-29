@@ -69,6 +69,7 @@ Farbe, Linienstärke, Schriftgröße und Fett stellst du in der Symbolleiste ein
 Das Ergebnis ist immer **nur der gewählte Bereich** in der **Originalauflösung** des Bildschirms, genau wie du es siehst.
 
 - **Kopieren** (Eingabe): landet in der Zwischenablage, bereit zum Einfügen.
+- **Ähnliche Bilder suchen** (Schaltfläche der Symbolleiste): kopiert das Ergebnis wie **Kopieren** und öffnet die Bildersuche (Google Lens, Bing oder TinEye) im Browser; mit **Strg+V** einfügen. SnapMark selbst sendet nichts.
 - **Speichern** (Strg+S): direkt im Speicherordner als `snapmark_20261125_143005.png` (Datum_Uhrzeit). Vorhandene Dateien werden nie überschrieben (es wird `_2`, `_3`, … angehängt). Standardordner: `Bilder\SnapMark`.
 - **Speichern unter** (Strg+Umschalt+S): Name und Ordner selbst wählen.
 
@@ -92,6 +93,7 @@ Infobereich → **Einstellungen**.
 | Speicherordner | Ziel von Strg+S. |
 | Sprache | Bahasa Indonesia, English, Español, Deutsch, 日本語, 简体中文, Français, Italiano, Português (Brasil), 한국어, Русский, العربية, Nederlands oder wie Windows. |
 | Verlauf | Wie viele Einträge behalten werden (0 = aus, höchstens 500). |
+| Bildersuche | Website für die Schaltfläche „Ähnliche Bilder suchen“: Google Lens, Bing, TinEye. Bei Bing zuerst auf das Kamerasymbol klicken, dann einfügen. Das Bild wird kopiert, Sie fügen es selbst im Browser ein. |
 | Mit Windows starten | SnapMark ist ab der Anmeldung bereit. |
 | Hinweisfarbe | Farbe des Anleitungstextes bei der Bereichsauswahl. |
 | Design | Wie Windows, Hell, Dunkel oder Liquid Glass. |

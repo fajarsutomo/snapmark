@@ -69,6 +69,7 @@ Colore, spessore, dimensione del carattere e grassetto si impostano nella barra 
 Il risultato è sempre **solo l'area selezionata**, alla **risoluzione originale** dello schermo, esattamente come la vedi.
 
 - **Copia** (Invio): va negli appunti, pronta da incollare.
+- **Cerca immagini simili** (pulsante della barra degli strumenti): copia il risultato come **Copia**, poi apre la pagina di ricerca immagini (Google Lens, Bing o TinEye) nel browser; incolla con **Ctrl+V**. SnapMark non invia nulla.
 - **Salva** (Ctrl+S): direttamente nella cartella di salvataggio come `snapmark_20261125_143005.png` (data_ora). I file esistenti non vengono mai sovrascritti (si aggiunge il suffisso `_2`, `_3`, …). Cartella predefinita: `Immagini\SnapMark`.
 - **Salva con nome** (Ctrl+Maiusc+S): scegli tu nome e cartella.
 
@@ -92,6 +93,7 @@ Area di notifica → **Impostazioni**.
 | Cartella di salvataggio | Destinazione di Ctrl+S. |
 | Lingua | Bahasa Indonesia, English, Español, Deutsch, 日本語, 简体中文, Français, Italiano, Português (Brasil), 한국어, Русский, العربية, Nederlands, oppure come Windows. |
 | Cronologia | Quanti elementi conservare (0 = disattivata, massimo 500). |
+| Ricerca immagini | Sito usato dal pulsante di ricerca immagini simili: Google Lens, Bing, TinEye. Su Bing, fai prima clic sull'icona della fotocamera, poi incolla. L'immagine viene copiata e la incolli tu nel browser. |
 | Avvia con Windows | SnapMark è pronto fin dall'accesso. |
 | Colore del suggerimento | Colore del testo con le istruzioni durante la scelta dell'area. |
 | Tema | Come Windows, Chiaro, Scuro o Liquid Glass. |

@@ -69,6 +69,7 @@ Color, line width, font size and bold are set in the toolbar; changes apply to t
 The result is always **only the selected area**, at the screen's **original resolution**, exactly as you see it.
 
 - **Copy** (Enter): goes to the clipboard, ready to paste.
+- **Search similar images** (toolbar button): copies the result like **Copy**, then opens the image-search page (Google Lens, Bing or TinEye) in your browser; paste with **Ctrl+V**. SnapMark itself sends nothing.
 - **Save** (Ctrl+S): straight to the save folder as `snapmark_20261125_143005.png` (date_time). Existing names are never overwritten (a suffix `_2`, `_3`, … is added). Default folder: `Pictures\SnapMark`.
 - **Save as** (Ctrl+Shift+S): choose the name and folder yourself.
 
@@ -92,6 +93,7 @@ Tray → **Settings**.
 | Save folder | Where Ctrl+S saves. |
 | Language | Bahasa Indonesia, English, Español, Deutsch, 日本語, 简体中文, Français, Italiano, Português (Brasil), 한국어, Русский, العربية, Nederlands, or same as Windows. |
 | History | How many items are kept (0 = off, at most 500). |
+| Image search | Site used by the search-similar-images button: Google Lens, Bing, TinEye. On Bing, click the camera icon first, then paste. The image is copied and you paste it in the browser yourself. |
 | Start with Windows | SnapMark is ready as soon as you sign in. |
 | Hint color | Color of the instruction text while selecting an area. |
 | Theme | Same as Windows, Light, Dark, or Liquid Glass. |

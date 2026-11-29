@@ -69,6 +69,7 @@ Warna, ketebalan, ukuran font, dan tebal dapat diubah di toolbar; perubahan berl
 Hasilnya selalu **hanya area yang dipilih**, pada **resolusi asli layar**, persis seperti yang terlihat.
 
 - **Salin** (Enter): masuk ke clipboard, siap ditempel.
+- **Cari gambar serupa** (tombol di toolbar): menyalin hasil seperti **Salin**, lalu membuka halaman pencarian gambar (Google Lens, Bing, atau TinEye) di browser; tempel dengan **Ctrl+V**. SnapMark sendiri tidak mengirim apa pun.
 - **Simpan** (Ctrl+S): langsung ke folder simpan dengan nama `snapmark_20261125_143005.png` (tanggal_jam). Nama yang sudah ada tidak ditimpa (diberi akhiran `_2`, `_3`, …). Folder bawaan: `Gambar\SnapMark`.
 - **Simpan sebagai** (Ctrl+Shift+S): pilih nama dan folder sendiri.
 
@@ -92,6 +93,7 @@ Tray → **Pengaturan**.
 | Folder simpan | Tujuan Ctrl+S. |
 | Bahasa | Bahasa Indonesia, English, Español, Deutsch, 日本語, 简体中文, Français, Italiano, Português (Brasil), 한국어, Русский, العربية, Nederlands, atau ikuti Windows. |
 | Riwayat | Jumlah item yang disimpan (0 = mati, maksimal 500). |
+| Pencarian gambar | Situs untuk tombol cari gambar serupa: Google Lens, Bing, TinEye. Di Bing, klik ikon kamera dulu, lalu tempel. Gambar disalin dan Anda menempelkannya sendiri di browser. |
 | Mulai bersama Windows | SnapMark langsung siap sejak login. |
 | Warna petunjuk | Warna teks instruksi saat memilih area. |
 | Tema | Ikuti Windows, Terang, Gelap, atau Liquid Glass. |

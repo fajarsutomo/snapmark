@@ -69,6 +69,7 @@ Kleur, lijndikte, lettergrootte en vet stel je in op de werkbalk; wijzigingen ge
 Het resultaat is altijd **alleen het gekozen gebied**, in de **oorspronkelijke resolutie** van het scherm, precies zoals je het ziet.
 
 - **Kopiëren** (Enter): naar het klembord, klaar om te plakken.
+- **Vergelijkbare afbeeldingen zoeken** (knop in de werkbalk): kopieert het resultaat zoals **Kopiëren** en opent daarna de pagina voor afbeeldingen zoeken (Google Lens, Bing of TinEye) in je browser; plak met **Ctrl+V**. SnapMark verstuurt zelf niets.
 - **Opslaan** (Ctrl+S): direct in de opslagmap als `snapmark_20261125_143005.png` (datum_tijd). Bestaande bestanden worden nooit overschreven (er wordt `_2`, `_3`, … toegevoegd). Standaardmap: `Afbeeldingen\SnapMark`.
 - **Opslaan als** (Ctrl+Shift+S): kies zelf naam en map.
 
@@ -92,6 +93,7 @@ Systeemvak → **Instellingen**.
 | Opslagmap | Bestemming van Ctrl+S. |
 | Taal | Bahasa Indonesia, English, Español, Deutsch, 日本語, 简体中文, Français, Italiano, Português (Brasil), 한국어, Русский, العربية, Nederlands, of zoals Windows. |
 | Geschiedenis | Hoeveel items bewaard blijven (0 = uit, maximaal 500). |
+| Afbeeldingen zoeken | Site voor de knop Vergelijkbare afbeeldingen zoeken: Google Lens, Bing, TinEye. Klik bij Bing eerst op het camerapictogram en plak dan. De afbeelding wordt gekopieerd en je plakt hem zelf in de browser. |
 | Starten met Windows | SnapMark staat klaar zodra je inlogt. |
 | Hintkleur | Kleur van de instructietekst tijdens het kiezen van een gebied. |
 | Thema | Zoals Windows, Licht, Donker of Liquid Glass. |
