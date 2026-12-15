@@ -1,6 +1,6 @@
 # SnapMark — rilis
 
-Situs produk: https://fatestudio-id.github.io/snapmark/
+Situs produk: https://snapmark.fatestudio.id/
 
 Repo ini berisi rilis SnapMark (installer Windows + `latest.json` untuk pembaruan otomatis), situs produk (`docs/`), dan panduan pengguna 13 bahasa (`guide/`). Unduh installer terbaru di halaman [Releases](../../releases/latest).
 
